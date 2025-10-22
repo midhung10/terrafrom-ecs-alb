@@ -1,0 +1,12 @@
+terrafrom/Alb/.terraform/
+terraform/ALB/*.tfstate
+terraform/ALB/*.tfstate.backup
+terraform/ALB/.terraform.lock.hcl
+terrafrom/Alb/.terraform/*
+
+terrafrom/.terraform/providers/*
+terrafrom/ECS-Module/.terraform/
+terraform/ECS-Module/*.tfstate
+terraform/ECS-Module/*.tfstate.backup
+terraform/ECS-Module/.terraform.lock.hcl
+~                                   
